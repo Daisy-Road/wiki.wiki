@@ -1,5 +1,5 @@
 # Commandes basiques
-(par Hinode#---- et Supre =3#----)
+(par Hinode et Supre =3)
 
 En bash, les commandes ont toutes une structure simple:  
 `cmd <arguments> -o <paramètre> --option <paramètre>`  
