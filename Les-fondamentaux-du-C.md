@@ -86,7 +86,7 @@ switch(age) {
         break;
 }
 ```
-**Le programme retourne:** Tu as 15 ans.
+**Le programme retourne:** Tu as 15 ans.  
 On remarque notamment l'intérêt du `break`:
 ```c
 int age = 15;
