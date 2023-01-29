@@ -271,7 +271,9 @@ sudo apt install build-essential
 ```
 Vous disposerez de toutes les commandes nécéssaires pour travailler. Notamment la commande `gcc` pour _GNU C Compiler_ l'un des compilateurs les plus connus...  
 Une fois que vous avez **sauvegardé** (oui ça arrive d'oublier !) exécuter la commande  
-`gcc <fichier> -o <nom> -Wall`  
+```bash
+gcc <fichier> -o <nom> -Wall
+```  
 ici, dans `<fichier>` vous aurez indiqué ou se trouve le fichier dans votre arborescense et dans <nom> vous aurez indiqué le nom de votre fichier exécutable qui contient donc le code que vous avez écrit de manière lisible pour la machine.  
 - le paramètre `-o` viens de **output** et indique donc quelle sera le fichier exécutable à créer (ou à modifier)
 - le paramètre `-Wall` viens de **Warning all** et vous avertit de toutes les potentiels erreurs que vous ayez pu faire dans votre programme C
