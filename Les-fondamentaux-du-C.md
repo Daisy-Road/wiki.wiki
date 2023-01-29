@@ -276,6 +276,6 @@ gcc <fichier> -o <nom> -Wall
 ```  
 ici, dans `<fichier>` vous aurez indiqué ou se trouve le fichier dans votre arborescense et dans <nom> vous aurez indiqué le nom de votre fichier exécutable qui contient donc le code que vous avez écrit de manière lisible pour la machine.  
 - le paramètre `-o` viens de **output** et indique donc quelle sera le fichier exécutable à créer (ou à modifier)
-- le paramètre `-Wall` viens de **Warning all** et vous avertit de toutes les potentiels erreurs que vous ayez pu faire dans votre programme C
+- le paramètre `-Wall` viens de **Warning all** et vous avertit de toutes les potentielles erreurs que vous ayez pu faire dans votre programme C
 
-Pour exécuter le programme il suffit d'indiquer son chemin d'accès (son arvorescence donc) à l'intérieur du terminal.
+Pour exécuter le programme il suffit d'indiquer son chemin d'accès (son arborescence donc) à l'intérieur du terminal.
