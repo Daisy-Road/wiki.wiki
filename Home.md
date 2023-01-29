@@ -6,6 +6,6 @@ D'ici vous pourrez avoir accès à des ressources pratiques sur la programmation
 Les matières actuellement couvertes sont:
 
 * Le langage C
-* Le bash
+* [Le bash](https://github.com/Daisy-Road/wiki/wiki/Bash)
 
 Ressources are only available in French
