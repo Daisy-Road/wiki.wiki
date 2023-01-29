@@ -11,7 +11,7 @@ On a aussi utiliser l'option `--option` qui prend aussi un `<paramètre>` sauf q
 
 ### Le fonctionnement de l'aborescence UNIX (Linux)
 
-Un chemin est une succession de répertoires séparés par / (e.g. rep1/rep2/rep3), ldont l'origine peut être:  
+Un chemin est une succession de répertoires séparés par / (e.g. rep1/rep2/rep3), dont l'origine peut être:  
 — \<rien\> : le répertoire courant par défaut  
 — ./     : le répertoire courant  
 — ../    : le répertoire parent du répertoire courant  
