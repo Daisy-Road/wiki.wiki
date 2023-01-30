@@ -269,7 +269,7 @@ Munissez vous d'abord des outils dont vous avez besoin. Si vous êtes sur Ubuntu
 ```bash
 sudo apt install build-essential
 ```
-Vous disposerez de toutes les commandes nécéssaires pour travailler. Notamment la commande `gcc` pour _GNU C Compiler_ l'un des compilateurs les plus connus...  
+Vous disposerez de toutes les commandes nécessaires pour travailler. Notamment la commande `gcc` pour _GNU C Compiler_ l'un des compilateurs les plus connus...  
 Une fois que vous avez **sauvegardé** (oui ça arrive d'oublier !) exécuter la commande  
 ```bash
 gcc <fichier> -o <nom> -Wall
