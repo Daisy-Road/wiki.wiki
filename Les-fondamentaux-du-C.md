@@ -262,7 +262,7 @@ La valeur de x est 2.
 Si vous avez tout compris ici, alors les pointeurs n'ont plus de secret pour vous !
 
 # La compilation
-Il est recommandé de maîtriser (Bash)[https://github.com/Daisy-Road/wiki/wiki/Bash] avant de continuer ici !
+Il est recommandé de maîtriser [Bash](https://github.com/Daisy-Road/wiki/wiki/Bash) avant de continuer ici !
 
 Pour compiler un programme en C rien de plus facile !  
 Munissez vous d'abord des outils dont vous avez besoin. Si vous êtes sur Ubuntu vous pouvez exécuter la commande:
