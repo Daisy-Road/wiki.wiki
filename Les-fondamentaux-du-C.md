@@ -23,7 +23,7 @@ Si vous avez tout compris, cette variable ne stockera que les nombres positifs e
 
 # La logique
 
-En C la syntaxe logique se rapproche également de nombreux langages
+En C, la syntaxe logique se rapproche également de nombreux langages.
 
 ## Opérateurs logiques
 
@@ -36,8 +36,8 @@ Prenons `a` et `b` deux nombres à comparer, les instructions suivantes testeron
 - `a <= b`: a inférieur ou égal à b
 - `a >= b`: a supérieur ou égal à b
 
-### Entre des conditions
-Prenons cette fois ci les conditions `c1` et `c2`, les instructions suivantes testront tels que...
+### Entre des conditions (opérateurs logiques) 
+Prenons cette fois ci les conditions `c1` et `c2`, les instructions suivantes testeront telles que...
 - `c1 && c2`: c1 et c2 sont vraies
 - `c1 || c2`: c1 ou c2 **OU BIEN LES DEUX** sont vraies
 - `!c1`: c1 n'est pas vraie
@@ -53,7 +53,7 @@ if (condition) {
 }
 ```
 ## Blocs switch
-L'utilisation du `else if` peut devenir très lourde est peu lisible pour de nombreuses conditions, c'est pourquoi il existe le `switch`
+L'utilisation du `else if` peut devenir très lourde et peu lisible pour de nombreuses conditions, c'est pourquoi il existe le `switch`
 de manière général la syntaxe du `switch` peut se faire ainsi:
 ```c
 switch(variable) { 
@@ -68,7 +68,7 @@ switch(variable) {
          break; // Une fois cette instruction atteinte, le programme sortira du switch et ne testera pas les situations suivantes
     default:
          // Action à exécuter peu importe la valeur de la variable
-         break; // Même si ce n'est pas nécéssaire ici, il est de convention de laisser le break à la fin de l'instruction default
+         break; // Même si ce n'est pas nécessaire ici, il est de convention de laisser le break à la fin de l'instruction default
 ```
 **Par exemple:** Voici à quoi peut ressembler un switch dans un véritable programme
 ```c
@@ -105,7 +105,7 @@ switch(age) {
 Tu as 15 ans.  
 Tu n'as ni 0 ans ni 15 ans  
 ## One liner
-Il est possible de tester une condition en une ligne et d'éxécuter une instrcution avec l'opérateur `?`  
+Il est possible de tester une condition en une ligne et d'exécuter une instruction avec l'opérateur `?`  
 **Exemple**
 ```c
 int age = 17;
@@ -126,7 +126,7 @@ Ainsi la valeur de `il_a_quinze_ans` sera de `1` si la condition `age == 15` est
 
 # Les boucles
 
-La syntaxe de C avec les boucles se rapproche de beaucoup de langages de programmation
+La syntaxe de C avec les boucles se rapproche de beaucoup de langages de programmation notamment Java. 
 ## La boucle while
 Il s'agit de la boucle la plus primitive...  
 ```c
@@ -141,7 +141,7 @@ _fait ça... (je ne connais pas la condition encore donc je le fais) puis contin
 ```c
 do { 
     // Le code va s'exécuter une fois
-} while(condition) // Le code se réexecutera si la condition est validée
+} while(condition) // Le code se réexécutera si la condition est validée
 ```
 ## La boucle for
 Le mieux est de voir la syntaxe directement
@@ -182,11 +182,11 @@ Bonjour 3 fois !
 Bonjour 4 fois !   
   
 
-**A noter que:** la variable i sera accessible uniquement au sein de la boucle et n'existera plus au delà sauf pour la syntaxe de la boucle `(4)`
+**A noter que:** la variable i sera accessible uniquement au sein de la boucle et n'existera plus au delà sauf pour la syntaxe de la boucle `(4)` car C est un langage qui suit une logique de bloc ! C'est-à-dire que si vous voulez conserver un itérateur en dehors de la boucle, il faudra le déclarer en amont. 
 
 ## Instruction dans les boucles
-Il existe des instructions spécifique qui ne fonctionne que au sein d'une boucle:
-`break;`: Arrêtera la boucle immédiatemment
+Il existe des instructions spécifiques qui ne fonctionne que au sein d'une boucle:
+`break;`: Arrêtera la boucle immédiatement
 `continue;`: N'exécutera pas la suite de la boucle et reprendra au début, si la condition de la boucle est toujours validée
 
 # Les pointeurs
@@ -203,18 +203,18 @@ Pour connaître l'adresse de a, je peux utiliser `&a` qui renverra donc l'adress
 Maintenant, si je souhaite la stocker, je vais de voir utiliser un pointeur. Il s'agit d'une autre variable, comme le `a` sauf que son `type` va être différent:  
 `int* p` est une variable de type `int*` autrement dit, une variable qui stock l'adresse mémoire d'un `int`  
 
-Si vous avez à peu près compris, vous saurez que pour faire stocker à p l'adresse de notre variable `a`il suffira d'exécuter l'instruction suivante:  
+Si vous avez à peu près compris, vous saurez que pour faire stocker à p l'adresse de notre variable `a` il suffira d'exécuter l'instruction suivante:  
 `int* p = &a;`  
 Dorénavant, notre variable `p` prendra la valeur `0x7ffe5367e044`, autrement dit, la valeur de l'adresse de `a`.  
 
 Afin de pouvoir accéder au contenu de l'adresse `0x7ffe5367e044`, je peux utiliser l'instruction `*p` qui me permettra ainsi de récupérer la valeur stockée à l'adresse `0x7ffe5367e044`. Si vous avez compris, la valeur de `*p` sera de `9`, c'est la valeur de `a`.  
 
-Je peux tout à fait changer la valeur de `a`, en utilisant son adresse stockée dans `p`. Par exemple, je souhaite dorénavant que `a` prenne la valeur de `15`. On a deux instrcutions équivalentes:
+Je peux tout à fait changer la valeur de `a`, en utilisant son adresse stockée dans `p`. Par exemple, je souhaite dorénavant que `a` prenne la valeur de `15`. On a deux instructions équivalentes:
 `a = 15` <=> `*p=15`  
 Equivalente ? Non pas tout à fait... Si c'était le cas, pourquoi s'embêter avec cette histoire de pointeur ?  
 
 ## Intérêt du pointeur
-Il se trouve que ces instrcutions `a = 15` <=> `*p=15` sont belle et bien équivalente uniquement dans un certain bloc de code. Si par exemple je dispose de ce code
+Il se trouve que ces instructions `a = 15` <=> `*p=15` sont belle et bien équivalente uniquement dans un certain bloc de code. Si par exemple je dispose de ce code
 
 ```c
 #include <stdio.h>
@@ -233,8 +233,8 @@ int main() {
 **Ce programme affichera:**  
 La valeur de x est 1.  
 
-Ce qu'il s'est passé, c'est qu'en entrant x dans le paramètre de la fonction `incrémeter`, sa valeur a été copiée puis stockée dans une variable `a` le temps de l'éxécution de la fonction  
-Ainsi, si je souhaite réelemment incrémenter la valeur de x par 1 je peux écrire ma fonction `incrémenter` comme ceci
+Ce qu'il s'est passé, c'est qu'en entrant x dans le paramètre de la fonction `incremeter`, sa valeur a été copiée puis stockée dans une variable `a` le temps de l'exécution de la fonction  
+Ainsi, si je souhaite réellement incrémenter la valeur de x par 1 je peux écrire ma fonction `incrémenter` comme ceci
 
 ```c
 void incrementer(int* a) { 
@@ -242,9 +242,9 @@ void incrementer(int* a) {
 }
 ```
 **Remarquez** que la fonction incrémenter ne prend plus en paramètre un `int` mais bien un `int*` qui, si vous avez compris, est un type de variable qui permet de stocker l'adresse mémoire d'un `int`.  
-Si vous avez également l'oeil, vous aurez aussi probablement constater qu'on utilse `*a = *a + 1` car on récupère la valeur contenue à l'adresse indiquée par le pointeur `a`. Si on avait utilisé `a = a + 1` on aurait redéfini le contenu de la variable `a` qui stocke une adresse. En plus de ne pas faire ce qu'on souhaite, cette instruction est fausse puisque l'on a vu que **une adresse et un nombre** était deux valeurs différentes.  
+Si vous avez également l'œil, vous aurez aussi probablement constater qu'on utilise `*a = *a + 1` car on récupère la valeur contenue à l'adresse indiquée par le pointeur `a`. Si on avait utilisé `a = a + 1` on aurait redéfini le contenu de la variable `a` qui stocke une adresse. En plus de ne pas faire ce qu'on souhaite, cette instruction est fausse puisque l'on a vu que **une adresse et un nombre** était deux valeurs différentes.  
 
-Ainsi, il est nécéssaire de changer nos instrcutions dans notre fonction `main`:
+Ainsi, il est nécessaire de changer nos instructions dans notre fonction `main`:
 ```c
 int main() { 
     int x = 1;
@@ -257,7 +257,7 @@ int main() {
 **Ce programme affichera:**  
 La valeur de x est 2.  
 
-**Remarquez** que nous avons utilisé `&x` pour retrouver l'adresse de `x`et que nous l'avons stocké dans une variable `p`. Cette variable a été mise en paramètre `p`. Comme précédemment, celle-ci a aussi été copiée et mise dans une variable `a` durant l'exécution de la fonction `incrémenter`. Cependant, cette fois-ci, le fait qu'elle soit copiée nous importe peu, puisqu'on ne modifie plus la valeur contenue dans `a` mais **la valeur contenue à l'adresse pointée par** `a`.  
+**Remarquez** que nous avons utilisé `&x` pour retrouver l'adresse de `x` et que nous l'avons stocké dans une variable `p`. Cette variable a été mise en paramètre `p`. Comme précédemment, celle-ci a aussi été copiée et mise dans une variable `a` durant l'exécution de la fonction `incrementer`. Cependant, cette fois-ci, le fait qu'elle soit copiée nous importe peu, puisqu'on ne modifie plus la valeur contenue dans `a` mais **la valeur contenue à l'adresse pointée par** `a`.  
 
 Si vous avez tout compris ici, alors les pointeurs n'ont plus de secret pour vous !
 
@@ -274,7 +274,7 @@ Une fois que vous avez **sauvegardé** (oui ça arrive d'oublier !) exécuter la
 ```bash
 gcc <fichier> -o <nom> -Wall
 ```  
-ici, dans `<fichier>` vous aurez indiqué ou se trouve le fichier dans votre arborescense et dans <nom> vous aurez indiqué le nom de votre fichier exécutable qui contient donc le code que vous avez écrit de manière lisible pour la machine.  
+ici, dans `<fichier>` vous aurez indiqué ou se trouve le fichier dans votre arborescence et dans <nom> vous aurez indiqué le nom de votre fichier exécutable qui contient donc le code que vous avez écrit de manière lisible pour la machine.  
 - le paramètre `-o` viens de **output** et indique donc quelle sera le fichier exécutable à créer (ou à modifier)
 - le paramètre `-Wall` viens de **Warning all** et vous avertit de toutes les potentielles erreurs que vous ayez pu faire dans votre programme C
 
