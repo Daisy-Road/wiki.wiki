@@ -36,6 +36,7 @@ Si le dossier /parent n'existe pas et que vous lancez la commande : `mkdir -p ./
 **Paramètres:**  
 - `-r` (recursive): Surpprimera le dossier passer en option (comme `rmdir`) !
 - `-rf` (recursive force) : force la suppression
+- `-i`: demande à l'utilisateur de confirmer l'effacement de chaque fichier. Si la réponse ne commence pas par `y' ou `Y', le fichier est ignoré. Si les options -f et -i sont fournies simultanément, la dernière sur la ligne de commandes a l'avantage.
 ***
 **Deux en un**, la commande `mv`!  
 
