@@ -51,7 +51,7 @@ Si le dossier /parent n'existe pas et que vous lancez la commande : `mkdir -p ./
 ***
 
 #### Permissions (chmod)
-Chaque dossier et fichier dispose d'une permission qui peut s'écrire `rwxrwxrwx`  
+Chaque dossier et fichier dispose d'une permission qui peut s'écrire `rwxrwxrwx` et s'accompagne d'un `d` devant pour indiquer que c'est un dossier 
 Où le premier triplet correspond aux permissions du propriétaire du fichier (l'entité `u` pour _user_), le second au groupe du propriétaire (l'entité `g` pour _groupe_) et le troisième à tous les autres utilisateurs du système (l'entité `o` pour _others_).  
 Ces lettres correspondent à:  
 - `r` _(read)_: le droit de lecture sur un fichier/dossier
