@@ -1,7 +1,7 @@
 # Installer la lib Cini sur votre machine
 Par Supre =3
 ## Introduction
-*Cini* est une bibliothèque graphique simplifiée pour le C, vous permettant de comprendre les fondamentaux graphique de la bibliothèque plus avancée: *SDL2*  
+*Cini* est une bibliothèque graphique simplifiée pour le C, vous permettant de comprendre les fondamentaux graphiques d'une bibliothèque plus avancée: *SDL2* dont *Cini* dépend    
 
 :warning: **Prérequis**: 
 1. Ce tutoriel est dédié aux utilisateurs de machines ayant un fonctionnement basé sur UNIX dont MacOS, Linux ou Windows avec WSL. 
@@ -18,7 +18,7 @@ Vous devez disposer de l'application git sur votre machine.
 ### Pour MacOS
 Si vous ne disposez pas d'un package manager, vous pouvez l'installer directement [via le site officiel](https://git-scm.com/).  
 
-Si au contraire vous en avait un, n'hésitez pas à l'utiliser pour installer git.  
+Si au contraire vous en avez un, n'hésitez pas à l'utiliser pour installer git.  
 Par exemple avec HomeBrew, vous pouvez utiliser la commande:
 ```zsh
 brew install git
@@ -34,18 +34,18 @@ sudo apt install git
 ### Et après...
 
 Une fois que vous disposez de git, vous pouvez cloner [le répertoire Github de Cini](https://github.com/wegank/libcini).
-Le mieux est de le faire dans un nouveau dossier `local`:
+Le mieux est de le faire dans un nouveau dossier `local` à la racine de votre dossier HOME `~`:
 ```bash
 mkdir local
 cd local
 git clone https://github.com/wegank/libcini
 ``` 
 
-Une fois le téléchargement terminé, vous devriez avoir un nouveau dossier nommé `libcini`.
+Une fois le téléchargement terminé, vous devriez avoir un nouveau dossier nommé `libcini` dans le dossier `local`, faites `ls` pour le constater !
 
 ## Installer CMake pour le compiler
 
-Bien qu'on aurait pu s'en passer de compiler le code de *Cini* depuis sa source, il est toujours mieux de le faire soit même quand on en a l'occasion pour en comprendre la logique.  
+Bien qu'on aurait pu se passer de compiler le code de *Cini* depuis sa source, il est toujours mieux de le faire soit même quand on en a l'occasion pour en comprendre la logique.  
 
 Ainsi, afin de mener à bien la compilation de *Cini* nous avons besoin de *CMake*
 
@@ -58,20 +58,20 @@ brew install cmake
 ```
 
 ### Pour WSL et Linux
-Installer CMake à partir de votre gestionnaire de paquet.  
+Installez CMake à partir de votre gestionnaire de paquet.  
 Par exemple pour Ubuntu:
 ```bash
 sudo apt install cmake
 ```
 ## Installer les dépendances de Cini
 
-Pour fonctionner, *Cini* va avoir besoin des bibliothèques *SDL2*. Pas de panique, l'installation se fera plus rapidement que pour *Cini* !
+Pour fonctionner, *Cini* va avoir besoin des bibliothèques *SDL2*. Pas de panique ! l'installation se fera plus rapidement que pour *Cini* !
 
 ### Pour MacOS
 
 Vous devez vous procurer un package manager tel qu'[HomeBrew](https://brew.sh/index_fr) pour installer efficacement cette nouvelle librairie.
 
-Grâce à *HomeBrew*, vous serez en mesure d'installer rapidement différents outils pratique pour la programmation en une ligne de commande dans le terminal.  
+Grâce à *HomeBrew*, vous serez en mesure d'installer rapidement différents outils pratiques pour la programmation en une ligne de commande dans le terminal.  
 
 Une fois fait, vous pouvez exécuter les commandes suivantes:
 ```zsh
@@ -81,8 +81,8 @@ brew install sld2_ttf
 
 ### Pour Linux et WSL
 
-Utiliser le package manager de votre distribution pour vos procurer SDL2.  
-Par exemple, pour Ubuntu
+Utilisez le package manager de votre distribution pour vos procurer SDL2.  
+Par exemple, pour Ubuntu.
 ```bash
 sudo apt install libsdl2-dev
 sudo apt install libsdl2-ttf-dev
@@ -90,7 +90,7 @@ sudo apt install libsdl2-ttf-dev
 
 ## Compiler Cini
 
-Afin de pouvoir compiler *Cini* il faut que vous retournier sur le repertoire `?/local/libcini` que vous avez obtenu en [clonant le repo Github](#cloner-le-repo-git).  
+Afin de pouvoir compiler *Cini* il faut que vous retourniez sur le repertoire `~/local/libcini/` que vous avez obtenu en [clonant le repo Github](#cloner-le-repo-git).  
 A l'aide de la commande `cd` placez vous à l'intérieur et exécutez:
 ```bash
 mkdir build
@@ -99,18 +99,18 @@ cmake ..
 cpack ..
 ```
 
-Une fois fait, Cini devrait être compilé. Pour autant vous ne pourrez pas encore l'utiliser.
+Une fois fait, Cini devrait être compilé. Pour autant vous ne pourrez pas encore l'utiliser...
 
 ## Ajouter Cini à C
 
-Finalement, vous devrez modifier quelques variables afin d'avoir Cini de disponible pour vos programme C
+Finalement, vous devrez modifier quelques variables afin d'avoir Cini de disponible pour vos programmes C
 
 ### Pour Linux et WSL
 
-Le processus est simple. Si vous n'avez pas agit sur le shell alors il faut que vous modifiez votre fichier `~/.bashrc`.  
+Le processus est simple. Si vous n'avez pas agit sur le shell, vus devrez modifier votre fichier `~/.bashrc`.  
 Le code à l'intérieur de ce fichier s'exécutera à chaque fois que vous ouvrirez le terminal.  
 
-Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom sismilaire devrait se trouver à la racine de votre répertoire `~`. Normalement nommé `.<nom_du_shell>rc`  
+Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom similaire devrait se trouver à la racine de votre répertoire HOME `~`. Normalement nommé `.<nom_du_shell>rc`  
 
 Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc` 
 
@@ -120,7 +120,7 @@ Vous pouvez modifier rapidement ce fichier avec le logiciel `nano` qui est un é
 nano ~/.bashrc
 ``` 
 
-Une fois à l'intérieur, aller à la toute fin puis copiez collez ce code (avec clique droit sur le terminal):
+Une fois à l'intérieur, allez à la toute fin puis copiez collez ce code (avec clique droit sur le terminal):
 ```bash
 # On ajoute Cini à l'include de C pour éviter l'erreur de compilation
 export C_INCLUDE_PATH=$HOME/local/libcini/include/:$C_INCLUDE_PATH
@@ -132,7 +132,7 @@ export LD_LIBRARY_PATH=$HOME/local/libcini/build/src/:$LD_LIBRARY_PATH
 
 Si vous êtiez sur `nano`, appuyez sur `CTRL+X` pour fermer le dossier et sauvegardez en appuyant sur `Y` puis `Entrée`
 
-:bulb:**NB:** Si vous avez mis le fichier de libicini autrepart que dans `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence.
+:bulb:**NB:** Si vous avez mis le fichier de *libicini* autrepart que dans le dossier `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence. (on a `$HOME=/home/<nom_utilisateur>/`)
 
 Vous pouvez exécuter la commande suivante pour appliquer les changements immédiatement:
 ```bash
@@ -159,8 +159,6 @@ export LD_LIBRARY_PATH=$HOME/local/libcini/build/src/:$LD_LIBRARY_PATH
 Sauvegardez ceci sous le format Application dans le repertoire de votre choix. Le mieux est de le conserver dans un dossier fixé que vous ne risquez pas de supprimer.  
 
 Rendez-vous ensuite dans les *Paramètres*, puis dans *Utilisateurs et groupes* (ou *Comptes*), et enfin cliquez sur *Exécuter au démarrage*. Vous n'avez plus qu'à ajouter l'Application précédemment créée !
-
-:bulb: **Si les informations ici sont incorrectes, merci de le notifier !**
 
 ## Vérifiez que tout fonctionne !
 
