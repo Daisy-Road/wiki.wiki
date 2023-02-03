@@ -9,7 +9,7 @@ Pour les utilisateurs Windows n'ayant pas WSL, [apprenez comment l'installer ici
 
 2. Nous admetterons qu'un environnement de programmation C a été configuré sur votre machine. Si ce n'est pas le cas, [apprenez comment le faire facilement sur cet article](2-Environnement-pour-C).
    
-3. Vous devez maîtriser les fondamentaux de Bash, vous pourrez en apprendre plus sur les commandes de bases [avec cet article](1-Bash.md)
+3. Vous devez maîtriser les fondamentaux de Bash, vous pourrez en apprendre plus sur les commandes de bases [avec cet article](1-Bash)
 
 ## Cloner le repo git
 
