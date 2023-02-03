@@ -126,6 +126,11 @@ export LD_LIBRARY_PATH=$HOME/local/libcini/build/src/:$LD_LIBRARY_PATH
 
 :bulb:**NB:** Si vous avez mis le fichier de libicini autrepart que dans `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence.
 
+Vous pouvez exécuter la commande suivante pour appliquer les changements immédiatement:
+```bash
+source ~/.bashrc
+```
+
 ### Pour MacOS
 
 D'après [ce post de StackOverflow](https://stackoverflow.com/questions/6442364/running-script-upon-login-in-mac-os-x)
