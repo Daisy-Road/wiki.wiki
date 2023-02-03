@@ -69,7 +69,7 @@ Pour fonctionner, *Cini* va avoir besoin des bibliothèques *SDL2*. Pas de paniq
 
 ### Pour MacOS
 
-Vous devez vous procurer un package manager tel qu'[HomeBrew](https://brew.sh/index_fr) pour installer efficacemment cette nouvelle librairie.
+Vous devez vous procurer un package manager tel qu'[HomeBrew](https://brew.sh/index_fr) pour installer efficacement cette nouvelle librairie.
 
 Grâce à *HomeBrew*, vous serez en mesure d'installer rapidement différents outils pratique pour la programmation en une ligne de commande dans le terminal.  
 
@@ -129,6 +129,8 @@ export LIBRARY_PATH=$HOME/local/libcini/build/src/:$LIBRARY_PATH
 # On ajoute Cini au gestionnaire de librairie LD
 export LD_LIBRARY_PATH=$HOME/local/libcini/build/src/:$LD_LIBRARY_PATH
 ```
+
+Si vous êtiez sur `nano`, appuyez sur `CTRL+X` pour fermer le dossier et sauvegardez en appuyant sur `Y` puis `Entrée`
 
 :bulb:**NB:** Si vous avez mis le fichier de libicini autrepart que dans `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence.
 
