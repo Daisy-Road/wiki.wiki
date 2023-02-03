@@ -12,12 +12,12 @@ On a aussi utiliser l'option `--option` qui prend aussi un `<paramètre>` sauf q
 - `#!` dit shebang, se met en tête de fichier et indique à l'exécution où exécuter les lignes de commandes qui suivent.
 - `#` est le caractère croisillon (caractère d’échappement pour les commentaires). 
 - `$` permet d'accéder à la valeur d’une variable, quelques exemples d'utilisation ([parameter expansion](https://wiki.bash-hackers.org/syntax/pe)) : 
-   - $var /  ${var} : accède à la valeur de la variable var 
-   - ${#var}	    : compte le nombre de caractère, peut compter la chaîne de fin si la chaîne de caractère est mise entre guillemets
-   - ${var^^}       : transforme tous les caractères en leur analogue majuscule 
-   - $$             : valeur du PID 
-   - $!             : stocke le PID de la dernière commande lancé
-   - $?             : stocke la valeur de l'avant dernière commande lancé (donc celle qui l'a précède) 
+   - `$var` /  `${var}` : accède à la valeur de la variable var 
+   - `${#var}`	    : compte le nombre de caractère, peut compter la chaîne de fin si la chaîne de caractère est mise entre guillemets
+   - `${var^^}`       : transforme tous les caractères en leur analogue majuscule 
+   - `$$`             : valeur du PID 
+   - `$!`             : stocke le PID de la dernière commande lancé
+   - `$?`             : stocke la valeur de l'avant dernière commande lancé (donc celle qui l'a précède) 
 
 __NB :__ Si le shebang figure ailleurs qu'en début de fichier, il sera pris pour un simple commentaire. 
 
@@ -39,10 +39,10 @@ __NB :__ Le 2 dans `2>` et `2>>` correspond à l'indice du `stderr` dans la tabl
 
 ### Lancer des commandes simultanément  
 Il est possible d'écrire une infinité de commande sur la même ligne si on le voulait, voici le schéma à suivre : 
-- "A ; B" 	: exécute A puis exécute B
-- "A && B" 	: exécute B si A est vraie 
-- "A || B" 	: exécute B si A est faux
-- "A &" 	: exécute A en arrière-plan
+- `A ; B` 	: exécute A puis exécute B
+- `A && B` 	: exécute B si A est vraie 
+- `A || B` 	: exécute B si A est faux
+- `A &` 	: exécute A en arrière-plan
 
 
 ## Arborescence
@@ -107,6 +107,8 @@ On peut changer ces permissions grâce à la commande `chmod`:
 *** 
 
 ## Structure de contrôles 
+À noter quand Bash les espaces sont très sensible donc n'oubliez pas de mettre des espaces entre la condition. 
+
 ### Les conditions 
 ```
 if [ conditions ]; then
@@ -116,4 +118,31 @@ elif [ autre conditions ]; then
 else 
    instructions 
 fi
+```
+
+Une forme condensée : 
+`[ condition ]` $\Leftrightarrow$ `[[ condition ]]` $\Leftrightarrow$ test condition : 
+$$
+\left\{
+\begin{array}{ll}
+renvoie 0 si le test est vrai \\
+une valeur non nulle sinon
+\end{array}
+\right.
+$$
+
+Par exemple pour vérifier qu'il y ait bien un paramètre à l'exécution de la commande : 
+`[ $# -ne 2 ] && echo "Usage : $0 <param1> <param2>" && exit 1` 
+
+###Les boucles 
+```
+while [ conditions ]; do
+   instructions
+done
+```
+
+```
+for i in {debut..fin..pas}; do
+   instructions
+done
 ```
