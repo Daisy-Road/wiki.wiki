@@ -1,4 +1,6 @@
-lgrfgrual par
+_rédigé par tifennf_
+
+---
 
 Git est un système de gestion de **version** (fichier/dossier) très pratique.
 Il permet de gérer la "version" de vos fichiers ( dossiers aussi ), par exemple si vous avez un fichier texte d'hier et une nouvelle **version** de ce fichier que vous avez fait aujourd'hui, vous pouvez garder une trace des deux et donc passer de l'un à l'autre quand vous voulez.
