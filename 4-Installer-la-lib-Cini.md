@@ -112,9 +112,15 @@ Le code à l'intérieur de ce fichier s'exécutera à chaque fois que vous ouvri
 
 Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom sismilaire devrait se trouver à la racine de votre répertoire `~`. Normalement nommé `.<nom_du_shell>rc`  
 
-Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc`  
+Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc` 
 
-Une fois à l'intérieur, copiez collez ce code:
+Vous pouvez modifier ce fichier avec le logiciel `nano` qui est un éditeur de texte.
+
+```bash
+nano ~/.bashrc
+``` 
+
+Une fois à l'intérieur, aller à la toute fin puis copiez collez ce code (avec clique droit sur le terminal):
 ```bash
 # On ajoute Cini à l'include de C pour éviter l'erreur de compilation
 export C_INCLUDE_PATH=$HOME/local/libcini/include/:$C_INCLUDE_PATH
