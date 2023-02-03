@@ -114,7 +114,7 @@ Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom sismilai
 
 Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc` 
 
-Vous pouvez modifier ce fichier avec le logiciel `nano` qui est un éditeur de texte.
+Vous pouvez modifier rapidement ce fichier avec le logiciel `nano` qui est un éditeur de texte à l'intérieur du terminal.
 
 ```bash
 nano ~/.bashrc
