@@ -8,9 +8,46 @@ En bash, les commandes ont toutes une structure simple:
 Ici on a exécuter la commande `cmd` qui peut avoir une option `-o`, cette option prend un paramètre `<paramètre>`  
 On a aussi utiliser l'option `--option` qui prend aussi un `<paramètre>` sauf qu'on a utilisé 2 tirets puisque l'option qu'on a utilisé est un mot complet.
 
+À noter également, dans un script Shell : 
+- `#!` dit shebang, se met en tête de fichier et indique à l'exécution où exécuter les lignes de commandes qui suivent.
+- `#` est le caractère croisillon (caractère d’échappement pour les commentaires). 
+- `$` permet d'accéder à la valeur d’une variable, quelques exemples d'utilisation ([parameter expansion](https://wiki.bash-hackers.org/syntax/pe)) : 
+   - $var /  ${var} : accède à la valeur de la variable var 
+   - ${#var}	    : compte le nombre de caractère, peut compter la chaîne de fin si la chaîne de caractère est mise entre guillemets
+   - ${var^^}       : transforme tous les caractères en leur analogue majuscule 
+   - $$             : valeur du PID 
+   - $!             : stocke le PID de la dernière commande lancé
+   - $?             : stocke la valeur de l'avant dernière commande lancé (donc celle qui l'a précède) 
+
+__NB :__ Si le shebang figure ailleurs qu'en début de fichier, il sera pris pour un simple commentaire. 
+
+### Redirection de flux 
+En Bash et dans les autres langages de programmations, il existe des canaux de communications ! Il s'agit de partage explicite d'information. 
+Il y a 3 flux standards : `stdin` (clavier = entrée standard), `stdout` (écran = sortie standard), `stderr` (erreur = sortie standard partagée avec stdout). 
+
+Par exemple, quand vous allez exécuter la commande `echo` celle-ci affichera ce qui lui est passé en paramètre sur sa sortie standard (écran du terminal). 
+Et si on veut écrire/lire sur un autre flux alors ? C'est ainsi qu'intervient la redirection de flux, on va demander explicitement à l'interpréteur Bash de rediriger l'information ailleurs. Ci-dessous la syntaxe à appliquer : 
+
+- `cmd > fichier`   : la commande écrira dans le fichier __en l’écrasant s’il existe__ ; 
+- `cmd >> fichier`  : la commande écrira __à la fin du fichier__ en le créant si nécessaire ;
+- `cmd 2> fichier`  : la commande écrira ses erreurs dans le fichier __en l’écrasant s’il existe__ ;
+- `cmd 2>> fichier` : la commande écrira ses erreurs __à la fin du fichier__ en le créant si nécessaire ;
+- `cmd < fichier`   : la commande ne lira pas sur le clavier, mais dans le fichier.  
+
+__NB :__ Le 2 dans `2>` et `2>>` correspond à l'indice du `stderr` dans la table des descripteurs. 
+
+
+### Lancer des commandes simultanément  
+Il est possible d'écrire une infinité de commande sur la même ligne si on le voulait, voici le schéma à suivre : 
+- "A ; B" 	: exécute A puis exécute B
+- "A && B" 	: exécute B si A est vraie 
+- "A || B" 	: exécute B si A est faux
+- "A &" 	: exécute A en arrière-plan
+
+
 ## Arborescence
 
-### Le fonctionnement de l'aborescence UNIX (Linux)
+### Le fonctionnement de l'arborescence UNIX (Linux)
 
 Un chemin est une succession de répertoires séparés par / (e.g. rep1/rep2/rep3), dont l'origine peut être:  
 — \<rien\> : le répertoire courant par défaut  
@@ -62,3 +99,21 @@ On peut changer ces permissions grâce à la commande `chmod`:
 - `chmod <entités>+<permissions> <fichier>` : permet à celui qui possède le fichier de gérer les droits sur celui-ci
 **Exemple :**
 `chmod u+rx file` : donne la permission de lecture d'exécution à l'utilisateur sur le fichier `file`
+***
+
+`echo <text>` : permet d'afficher ce qui lui est donné en paramètre 
+- `-n` : empêche le retour à la ligne
+
+*** 
+
+## Structure de contrôles 
+### Les conditions 
+```
+if [ conditions ]; then
+   instructions
+elif [ autre conditions ]; then
+   instructions
+else 
+   instructions 
+fi
+```
