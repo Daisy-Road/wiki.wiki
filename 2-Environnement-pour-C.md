@@ -1,4 +1,4 @@
-# Un environnement adéquate pour coder en C
+# Un environnement adéquat pour coder en C
 Par Supre =3
 ## Introduction
 Il s'agit ici d'un petit article pour aider chacun à avoir un environnement convenable pour coder en C (et peut être dans d'autres langages dans le futur).   
