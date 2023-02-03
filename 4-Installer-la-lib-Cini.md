@@ -63,6 +63,30 @@ Par exemple pour Ubuntu:
 ```bash
 sudo apt install cmake
 ```
+## Installer les dépendances de Cini
+
+Pour fonctionner, *Cini* va avoir besoin des bibliothèques *SDL2*. Pas de panique, l'installation se fera plus rapidement que pour *Cini* !
+
+### Pour MacOS
+
+Vous devez vous procurer un package manager tel qu'[HomeBrew](https://brew.sh/index_fr) pour installer efficacemment cette nouvelle librairie.
+
+Grâce à *HomeBrew*, vous serez en mesure d'installer rapidement différents outils pratique pour la programmation en une ligne de commande dans le terminal.  
+
+Une fois fait, vous pouvez exécuter les commandes suivantes:
+```zsh
+brew install sdl2
+brew install sld2_ttf
+```
+
+### Pour Linux et WSL
+
+Utiliser le package manager de votre distribution pour vos procurer SDL2.  
+Par exemple, pour Ubuntu
+```bash
+sudo apt install libsdl2-dev
+sudo apt install libsdl2-ttf-dev
+```
 
 ## Compiler Cini
 
@@ -124,31 +148,6 @@ Sauvegardez ceci sous le format Application dans le repertoire de votre choix. L
 Rendez-vous ensuite dans les *Paramètres*, puis dans *Utilisateurs et groupes* (ou *Comptes*), et enfin cliquez sur *Exécuter au démarrage*. Vous n'avez plus qu'à ajouter l'Application précédemment créée !
 
 :bulb: **Si les informations ici sont incorrectes, merci de le notifier !**
-
-## Installer les dépendances de Cini
-
-Pour fonctionner, *Cini* va avoir besoin des bibliothèques *SDL2*. Pas de panique, l'installation se fera plus rapidement que pour *Cini* !
-
-### Pour MacOS
-
-Vous devez vous procurer un package manager tel qu'[HomeBrew](https://brew.sh/index_fr) pour installer efficacemment cette nouvelle librairie.
-
-Grâce à *HomeBrew*, vous serez en mesure d'installer rapidement différents outils pratique pour la programmation en une ligne de commande dans le terminal.  
-
-Une fois fait, vous pouvez exécuter les commandes suivantes:
-```zsh
-brew install sdl2
-brew install sld2_ttf
-```
-
-### Pour Linux et WSL
-
-Utiliser le package manager de votre distribution pour vos procurer SDL2.  
-Par exemple, pour Ubuntu
-```bash
-sudo apt install libsdl2-dev
-sudo apt install libsdl2-ttf-dev
-```
 
 ## Vérifiez que tout fonctionne !
 
