@@ -122,14 +122,14 @@ fi
 
 Une forme condensée : 
 `[ condition ]` $\Leftrightarrow$ `[[ condition ]]` $\Leftrightarrow$ test condition : 
-$$
+$
 \left\{
 \begin{array}{ll}
 renvoie 0 si le test est vrai \\
 une valeur non nulle sinon
 \end{array}
 \right.
-$$
+$
 
 Par exemple pour vérifier qu'il y ait bien un paramètre à l'exécution de la commande : 
 `[ $# -ne 2 ] && echo "Usage : $0 <param1> <param2>" && exit 1` 
