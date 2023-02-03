@@ -134,7 +134,7 @@ $$
 Par exemple pour vérifier qu'il y ait bien un paramètre à l'exécution de la commande : 
 `[ $# -ne 2 ] && echo "Usage : $0 <param1> <param2>" && exit 1` 
 
-###Les boucles 
+### Les boucles 
 ```
 while [ conditions ]; do
    instructions
