@@ -21,6 +21,16 @@ unsigned long int ma_variable = 94547565786675765765678;
 ```
 Si vous avez tout compris, cette variable ne stockera que les nombres positifs et aura une borne plus grande que la borne maximale `unsigned int`
 
+## Petit point sur les opérateurs
+```c
+int n = 0;
+n++; // incrémente de 1 la variable n puis renvoi la nouvelle valeur et c'est équivalent à faire n = n + 1
+++n; // incrémente de 1 la variable n puis renvoi l'ancienne valeur
+```
+
+Idéalement, n'utilisez pas le ++n pour éviter toute confusion.
+
+
 # La logique
 
 En C, la syntaxe logique se rapproche également de nombreux langages.
