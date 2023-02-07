@@ -203,7 +203,7 @@ Bonjour 4 fois !
 
 Voici un schéma explicatif issue [de ce site](https://www.programiz.com/c-programming/c-break-continue-statement) sur ce que fait le code à chaque instruction dans chaque boucle.
 
-![Schéma break continue](schéma_break_continue.jpg)
+![Schéma break continue](schema_break_continue.jpg)
 
 # Les pointeurs
 [Cours sur les pointeurs (OpenClassroom)](https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672176-creez-et-initialisez-des-pointeurs)  
