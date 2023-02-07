@@ -271,6 +271,23 @@ La valeur de x est 2.
 
 Si vous avez tout compris ici, alors les pointeurs n'ont plus de secret pour vous !
 
+# Les fonctions stdio
+## Le scanf
+
+La fonction `scanf` est une fonction qui attend une `input` utilisateur
+Elle prend deux paramètre:
+
+- En premier, c'est le *format* (donc % suivi de qqc) qui est entre guillemet. Il indique à C comment la mémoire doit être allouée: Doit-il traiter l'information comme un `float`, un `int`, un `char` ? C'est ce que tu indique dans le format (car effectivement ces variables ne sont pas codées de la même manière dans la mémoire)
+
+- Le second paramètre est une adresse. Plus spécifiquement l'adresse sur laquelle tu souhaite stockée la valeur récupérée par l'utilisateur. 
+
+Par exemple, je souhaite récupérer un `int` entré par l'utilisateur et le stocker dans la variable `a`.
+Je peux écrire le code ci-dessous:
+```c
+int a;
+scanf("%d", &a);
+```
+
 # La compilation
 Il est recommandé de maîtriser [Bash](https://github.com/Daisy-Road/wiki/wiki/Bash) avant de continuer ici !
 
