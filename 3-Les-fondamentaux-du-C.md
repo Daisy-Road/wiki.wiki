@@ -252,7 +252,7 @@ void incrementer(int* a) {
 }
 ```
 **Remarquez** que la fonction incrémenter ne prend plus en paramètre un `int` mais bien un `int*` qui, si vous avez compris, est un type de variable qui permet de stocker l'adresse mémoire d'un `int`.  
-Si vous avez également l'œil, vous aurez aussi probablement constater qu'on utilise `*a = *a + 1` car on récupère la valeur contenue à l'adresse indiquée par le pointeur `a`. Si on avait utilisé `a = a + 1` on aurait redéfini le contenu de la variable `a` qui stocke une adresse. En plus de ne pas faire ce qu'on souhaite, cette instruction est fausse puisque l'on a vu que **une adresse et un nombre** était deux valeurs différentes.  
+Si vous avez également l'œil, vous aurez aussi probablement constater qu'on utilise `*a = *a + 1` car on récupère la valeur contenue à l'adresse indiquée par le pointeur `a`. Si on avait utilisé `a = a + 1` on aurait redéfini le contenu de la variable `a` qui stocke une adresse, ce qui n'est pas du tout ce que l'on souhaite.  
 
 Ainsi, il est nécessaire de changer nos instructions dans notre fonction `main`:
 ```c
