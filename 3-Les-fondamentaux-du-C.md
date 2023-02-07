@@ -195,9 +195,15 @@ Bonjour 4 fois !
 **A noter que:** la variable i sera accessible uniquement au sein de la boucle et n'existera plus au delà sauf pour la syntaxe de la boucle `(4)` car C est un langage qui suit une logique de bloc ! C'est-à-dire que si vous voulez conserver un itérateur en dehors de la boucle, il faudra le déclarer en amont. 
 
 ## Instruction dans les boucles
-Il existe des instructions spécifiques qui ne fonctionne que au sein d'une boucle:
-`break;`: Arrêtera la boucle immédiatement
-`continue;`: N'exécutera pas la suite de la boucle et reprendra au début, si la condition de la boucle est toujours validée
+`break` est une nouvelle instruction que tu n'as pas encore vue, elle va de paire avec l'instruction `continue`
+
+`break` arrête la boucle immédiatement sans sortir de la fonction, ça permet de pouvoir utiliser le code suivant
+
+`continue` fait passer la boucle à l'étape suivante sans exécuter le reste de son contenu.
+
+Voici un schéma explicatif issue [de ce site](https://www.programiz.com/c-programming/c-break-continue-statement) sur ce que fait le code à chaque instruction dans chaque boucle.
+
+![Schéma break continue](schéma_break_continue.jpg)
 
 # Les pointeurs
 [Cours sur les pointeurs (OpenClassroom)](https://openclassrooms.com/fr/courses/19980-apprenez-a-programmer-en-c/7672176-creez-et-initialisez-des-pointeurs)  
