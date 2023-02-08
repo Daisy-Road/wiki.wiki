@@ -41,6 +41,8 @@ cd local
 git clone https://github.com/wegank/libcini
 ``` 
 
+:warning: **NB** N'utilisez pas ce fichier comme stockage personnel, il vous servira notamment à installer les dépendances d'autres langages de programmation, alors il est important de le laisser tel quel
+
 Une fois le téléchargement terminé, vous devriez avoir un nouveau dossier nommé `libcini` dans le dossier `local`, faites `ls` pour le constater !
 
 ## Installer CMake pour le compiler
@@ -81,6 +83,13 @@ brew install sld2_ttf
 
 ### Pour Linux et WSL
 
+Avant d'installer un package, n'oubliez pas de mettre à jour votre système pour avoir les derenières versions compatibles.  
+Pour ubuntu par exemple:
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
 Utilisez le package manager de votre distribution pour vos procurer SDL2.  
 Par exemple, pour Ubuntu.
 ```bash
@@ -107,12 +116,13 @@ Finalement, vous devrez modifier quelques variables afin d'avoir Cini de disponi
 
 ### Pour Linux et WSL
 
-Le processus est simple. Si vous n'avez pas agit sur le shell, vus devrez modifier votre fichier `~/.bashrc`.  
+Le processus est simple. Si vous n'avez pas agit sur le shell, vous devrez modifier votre fichier `~/.bashrc`.  
 Le code à l'intérieur de ce fichier s'exécutera à chaque fois que vous ouvrirez le terminal.  
 
-Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom similaire devrait se trouver à la racine de votre répertoire HOME `~`. Normalement nommé `.<nom_du_shell>rc`  
+:bulb: Vous remarquerez que ce fichier se trouve **à la racine de votre repertoire HOME**: `~` et que ce **fichier est caché** car il commence par un `.`
 
-Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc` 
+> *Pour les utilisateurs ayant modifié leur shell, un fichier avec un nom similaire devrait se trouver à la racine de votre répertoire HOME `~`. Normalement nommé `.<nom_du_shell>rc`  
+> Par exemple, si vous utilisez `zsh`, le nom de ce fichier sera `.zshrc`*
 
 Vous pouvez modifier rapidement ce fichier avec le logiciel `nano` qui est un éditeur de texte à l'intérieur du terminal.
 
@@ -120,7 +130,8 @@ Vous pouvez modifier rapidement ce fichier avec le logiciel `nano` qui est un é
 nano ~/.bashrc
 ``` 
 
-Une fois à l'intérieur, allez à la toute fin puis copiez collez ce code (avec clique droit sur le terminal):
+Une fois à l'intérieur, allez à la toute fin puis copiez collez ce code (avec clique droit sur le terminal):  
+:bulb: Vous pouvez vous déplacer à l'aide des flèches sur votre clavier !
 ```bash
 # On ajoute Cini à l'include de C pour éviter l'erreur de compilation
 export C_INCLUDE_PATH=$HOME/local/libcini/include/:$C_INCLUDE_PATH
@@ -130,9 +141,10 @@ export LIBRARY_PATH=$HOME/local/libcini/build/src/:$LIBRARY_PATH
 export LD_LIBRARY_PATH=$HOME/local/libcini/build/src/:$LD_LIBRARY_PATH
 ```
 
-Si vous êtiez sur `nano`, appuyez sur `CTRL+X` pour fermer le dossier et sauvegardez en appuyant sur `Y` puis `Entrée`
+Si vous êtiez sur `nano`, appuyez sur `CTRL+X` pour fermer le fichier et sauvegardez en appuyant sur `Y` puis `Entrée`  
+:bulb: Comme vous avez pu probablement le constater: le caractère `^` sert à indiquer la pression de la touche `CTRL`. Vous serez amener à rencontrer cette notation plus tard !
 
-:bulb:**NB:** Si vous avez mis le fichier de *libicini* autrepart que dans le dossier `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence. (on a `$HOME=/home/<nom_utilisateur>/`)
+:warning:**NB:** Si vous avez mis le fichier de *libicini* autre part que dans le dossier `~/local/` veillez à bien modifier le chemin d'accès spécifié pour correspondre à votre arborecence. (on a `$HOME=/home/<nom_utilisateur>/`)
 
 Vous pouvez exécuter la commande suivante pour appliquer les changements immédiatement:
 ```bash
