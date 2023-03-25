@@ -293,6 +293,22 @@ Je peux écrire le code ci-dessous:
 int a;
 scanf("%d", &a);
 ```
+---
+
+# Les structures
+
+On définit une structure de la manière suivante,
+
+```c
+typedef struct _NOM {
+   TYPE VARIABLE1;
+   TYPE VARIABLE2;
+   // etc...
+} NOM
+```
+
+Le _ devant le nom c'est par convention, et le nom à la toute fin c'est le nom que l'on utilisera dans notre code.
+On peut considérer une structure comme un type composé ( un type fait à partir de types primitifs ).
 
 # La compilation
 Il est recommandé de maîtriser [Bash](https://github.com/Daisy-Road/wiki/wiki/Bash) avant de continuer ici !
