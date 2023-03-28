@@ -311,7 +311,7 @@ Le _ devant le nom c'est par convention, et le nom à la toute fin c'est le nom 
 On peut considérer une structure comme un type composé ( un type fait à partir de types primitifs ).
 
 # La compilation
-Il est recommandé de maîtriser [Bash](https://github.com/Daisy-Road/wiki/wiki/Bash) avant de continuer ici !
+Il est recommandé de maîtriser [Bash](https://github.com/Daisy-Road/wiki/wiki/1-Bash) avant de continuer ici !
 
 Pour compiler un programme en C rien de plus facile !  
 Munissez vous d'abord des outils dont vous avez besoin. Si vous êtes sur Ubuntu vous pouvez exécuter la commande:
