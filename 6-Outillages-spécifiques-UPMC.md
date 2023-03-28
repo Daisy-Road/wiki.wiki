@@ -1,5 +1,21 @@
 # Outillages spécifiques UPMC
 
+## Transférer ses mails UPMC vers sa boîte principal
+
+Nous allons dans cette article voir rapidement comment nous pouvons mettre votre adresse principal en copie des mails de votre boîte Zimbra.
+
+Ceci est très rapide et vous évitera de vous connecter à Zimbra pour lire vos mails.
+
+:warning: Si vous souhaitez pouvoir répondre au mail avec votre mail étudiant et avoir un contrôle sur l'ensemble de votre boîte mail, il est mieux de suivre l'article ["Synchroniser sa boîte mail UPMC"](#synchroniser-sa-boîte-mail-upmc)
+
+Connectez-vous à Zimbra puis allez dans préférences.  
+Rendez-vous ensuite dans l'onglet mail situé sur le côté gauche.  
+Renseignez ensuite votre mail dans la rubrique *Réception des mails*, dans la case *Faire suivre une copie à*
+
+Voici un schéma des différentes étapes abordées, vous remarquerez que ça se fait vraiment en trois clics :p
+
+![Image: Copie à l'arrivée d'un mail Zimbra](Zimba_copie_mail.png)
+
 ## Synchroniser sa boîte mail UPMC
 
 Il peut être difficile d'utiliser Zimbra, dans cette article nous verrons comment synchroniser votre boîte mail de l'université avec votre boîte mail principale.
