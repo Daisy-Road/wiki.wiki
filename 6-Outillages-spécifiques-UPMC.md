@@ -42,10 +42,10 @@ Dans votre application favorite, suivez ces étapes attentivement:
 
 ### Renseignez le **_serveur mail sortant_** ([SMTP](https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol))
 
-**Serveur**: `smtps.sorbonne-universite.fr`
+**Serveur**: `smtps.sorbonne-universite.fr`  
 **Port**: `465`  
 **Nom d'utilisateur**: Votre numéro étudiant  
-**Mot de passe**: Le même que vous utilisez pour vous connecter sur les sites UPMC
+**Mot de passe**: Le même que vous utilisez pour vous connecter sur les sites UPMC  
 
 :warning: Une fois de plus, si cela est requis **n'oubliez pas** d'activer l'authentification **SSL** ou **SSL/TLS** (et non pas juste TLS)  
 
