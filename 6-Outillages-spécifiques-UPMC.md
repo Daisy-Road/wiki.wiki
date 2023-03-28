@@ -53,7 +53,7 @@ Et voilà ! C'est terminé !
 
 ## Eduroam d'UPMC et la reMarkable 2
 
-Si vous êtes détenteur d'une tablette reMarkable 2, vous aurez sans doute constaté que la connection à eduroam est difficile.  
+Si vous êtes détenteur d'une tablette reMarkable 2, vous aurez sans doute constaté que la connexion à eduroam est difficile.  
 
 Dans cette article, nous développerons la technique vous permettant de vous connecter au réseau.
 
@@ -127,7 +127,7 @@ Copiez l'intégralité du certificat de, (donc tout ce qu'il y a l'intérieur de
 
 Sauvegardez le texte que vous avez copié dans un fichier que vous aurez enregistré sous le nom `ca.pem` pour [sauvegardez la clé publique](https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail)
 
-#### Créez le fichier *wpa_supplicant*
+### Créez le fichier *wpa_supplicant*
    
 Afin de faire reconnaître à la reMarkable le réseau wifi eduroam et de s'y connecter, nous devons créer un fichier de configuration [wpa_supplicant](https://wiki.archlinux.org/title/wpa_supplicant).
 
@@ -156,7 +156,7 @@ Remplacez les lignes `identity` et `password` respectivemment avec votre numéro
 
 Une fois que tout est fait, vous pouvez sauvegarder ce fichier sous le nom de `eduroam.conf`
 
-#### Créez le service système permettant de vous connecter
+### Créez le service système permettant de vous connecter
 
 Nous devrons créer un [fichier de service](https://www.imaginelinux.com/service-in-linux/) que nous activerons pour qu'il s’exécute dès l'allumage de la reMarkable
 
@@ -180,7 +180,7 @@ WantedBy=multi-user.target
 
 Sauvegardez ensuite le fichier sous le nom de `eduroam.service`
 
-#### Créez les dossiers nécessaires sur le `ssh` de la tablette
+### Créez les dossiers nécessaires sur le `ssh` de la tablette
 
 Nous allons très vite envoyer les fichiers, mais nous avons d'abord besoin de créer les dossiers nécessaire s'il n'existe pas.
 
@@ -213,7 +213,7 @@ Déconnectez-vous du `ssh` avec la commande
 exit
 ```
 
-#### Envoyez les fichiers sur la tablette avec `scp`
+### Envoyez les fichiers sur la tablette avec `scp`
 
 Une fois que vous avez confirmé que vous pouvez vous [connecter à la tablette en ssh](#connectez-vous-au-ssh-de-votre-tablette). Nous allons maintenant envoyer les fichiers que nous avons créé directement dessus.
 
@@ -244,7 +244,7 @@ Finalement, envoyons le [fichier de service](#créez-le-service-système-permett
 scp /chemin/de/eduroam.service root@10.11.99.1:/lib/systemd/system/
 ```
 
-#### Activez le service, redémarrez et c'est terminé !
+### Activez le service, redémarrez et c'est terminé !
 
 [Reconnectez vous au ssh](#se-connecter-au-ssh-de-la-remarkable) de votre tablette puis exécutez les commandes suivantes.
 
