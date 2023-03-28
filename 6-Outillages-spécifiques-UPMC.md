@@ -2,7 +2,7 @@
 
 ## Transférer ses mails UPMC vers sa boîte principal
 
-Nous allons dans cette article voir rapidement comment nous pouvons mettre votre adresse principal en copie des mails de votre boîte Zimbra.
+Nous allons dans cet article voir rapidement comment nous pouvons mettre votre adresse principal en copie des mails de votre boîte Zimbra.
 
 Ceci est très rapide et vous évitera de vous connecter à Zimbra pour lire vos mails.
 
@@ -18,7 +18,7 @@ Voici un schéma des différentes étapes abordées, vous remarquerez que ça se
 
 ## Synchroniser sa boîte mail UPMC
 
-Il peut être difficile d'utiliser Zimbra, dans cette article nous verrons comment synchroniser votre boîte mail de l'université avec votre boîte mail principale.
+Il peut être difficile d'utiliser Zimbra, dans cet article nous verrons comment synchroniser votre boîte mail de l'université avec votre boîte mail principale.
 
 Nous allons ici se connecter aux serveurs mails, ce qui vous permettra aussi de répondre et de gérer votre boîte mail directement via votre application de messagerie préférée sans jamais plu avoir à vous connecter sur la plateforme Zimbra.
 
@@ -55,7 +55,7 @@ Et voilà ! C'est terminé !
 
 Si vous êtes détenteur d'une tablette reMarkable 2, vous aurez sans doute constaté que la connexion à eduroam est difficile.  
 
-Dans cette article, nous développerons la technique vous permettant de vous connecter au réseau.
+Dans cet article, nous développerons la technique vous permettant de vous connecter au réseau.
 
 > :warning: Ce tutoriel n'a pas été testé pour le modèle reMarkable 1
 
