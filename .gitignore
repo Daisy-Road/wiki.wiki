@@ -1,2 +1,3 @@
 #ignoring main repository
 main/
+.vscode/
