@@ -15,6 +15,9 @@ Ainsi, git est un logiciel assez vaste mais il est facile et rapide de commencer
 Voilà, si vous voulez en savoir plus:
 
 [Un tutoriel git bien complet est disponible sur ce site](https://rogerdudler.github.io/git-guide/index.fr.html) 
+
 [Apprendre à utiliser Git en jouant !]( https://ohmygit.org/)
+
 [Gestion des branches](https://learngitbranching.js.org/?locale=fr_FR) 
+
 ![Git guide](https://imgur.com/jZaBglL.jpg)
