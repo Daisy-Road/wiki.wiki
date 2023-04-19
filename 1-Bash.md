@@ -50,11 +50,11 @@ Il est possible d'écrire une infinité de commande sur la même ligne si on le 
 ### Le fonctionnement de l'arborescence UNIX (Linux)
 
 Un chemin est une succession de répertoires séparés par / (e.g. rep1/rep2/rep3), dont l'origine peut être:  
-— \<rien\> : le répertoire courant par défaut  
-— ./     : le répertoire courant  
-— ../    : le répertoire parent du répertoire courant  
-— /      : la racine du système, on parle alors de chemin absolu  
-— ~/     : votre Home, le dossier de départ de toute session bash  
+— `<rien>` : le répertoire courant par défaut  
+— `./`     : le répertoire courant  
+— `../`    : le répertoire parent du répertoire courant  
+— `/`      : la racine du système, on parle alors de chemin absolu  
+— `~/`     : votre Home, le dossier de départ de toute session bash  
 
 ### Contrôle de l'arborescence
 
@@ -122,7 +122,8 @@ fi
 
 Une forme condensée : 
 `[ condition ]` $\Leftrightarrow$ `[[ condition ]]` $\Leftrightarrow$ test condition : 
-$\left\{ \begin{array}{ll}\text{renvoie 0 si le test est vrai} \\ \text{une valeur non nulle sinon} \end{array} \right.$
+- renvoie 0 si le test est vrai 
+- renvoie une valeur non nulle sinon
 
 Par exemple pour vérifier qu'il y ait bien un paramètre à l'exécution de la commande : 
 `[ $# -ne 2 ] && echo "Usage : $0 <param1> <param2>" && exit 1` 
