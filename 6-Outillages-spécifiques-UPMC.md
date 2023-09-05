@@ -257,3 +257,5 @@ Vous pouvez maintenant redémarrez votre tablette avec:
 reboot
 ```
 Profitez bien de la connexion eduroam sur votre tablette :D 
+
+> :bulb: La connexion ne sera peut être pas instantanée, et la tablette se déconnectera puis se reconnectera fréquemment si le réseau n'est pas stable. 
