@@ -59,6 +59,10 @@ Dans cet article, nous développerons la technique vous permettant de vous conne
 
 > :warning: Ce tutoriel n'a pas été testé pour le modèle reMarkable 1
 
+> :bulb: Il est recommandé de désactiver les mises à jour car une mise à jour est fortement susceptible de supprimer les fichiers nécessaires à la connexion.
+
+> Pour se faire, sur votre tablette, aller dans vos paramètres > général > Software (cliquez sur la version) > Automatic Updates off
+
 ### Sources mobilisées
 - [r/RemarkableTablet | Can't connect remarkable 2 to eduroam (reddit.com)](https://www.reddit.com/r/RemarkableTablet/comments/kdi0av/comment/istqix7/?utm_source=share&utm_medium=web2x&context=3)
 
