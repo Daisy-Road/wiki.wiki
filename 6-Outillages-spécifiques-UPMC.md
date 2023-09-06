@@ -59,7 +59,7 @@ Dans cet article, nous développerons la technique vous permettant de vous conne
 
 > :warning: Ce tutoriel n'a pas été testé pour le modèle reMarkable 1
 
-> :bulb: Il est recommandé de désactiver les mises à jour car une mise à jour est fortement susceptible de supprimer les fichiers nécessaires à la connexion.
+> :bulb: Il est recommandé de désactiver les mises à jour automatique car une mise à jour est fortement susceptible de supprimer les fichiers nécessaires à la connexion.
 
 > Pour se faire, sur votre tablette, aller dans vos paramètres > général > Software (cliquez sur la version) > Automatic Updates off
 
